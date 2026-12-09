@@ -18,6 +18,6 @@ public abstract class Expense {
         this.date = date;
     }
 
-    public abstract BigDecimal calculateEquivalentMontlyCost(YearMonth month);
+    public abstract BigDecimal calculateEquivalentMonthlyCost(YearMonth month);
     
 }
