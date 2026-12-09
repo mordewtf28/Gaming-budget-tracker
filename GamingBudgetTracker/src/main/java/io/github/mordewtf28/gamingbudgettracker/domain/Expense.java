@@ -19,5 +19,18 @@ public abstract class Expense {
     }
 
     public abstract BigDecimal calculateEquivalentMonthlyCost(YearMonth month);
+
+    public String getGameId() {
+        return gameId;
+    }
+
+    public BigDecimal getAmount() {
+        return amount;
+    }
+
+    public LocalDate getDate() {
+        return date;
+    }
+    
     
 }
