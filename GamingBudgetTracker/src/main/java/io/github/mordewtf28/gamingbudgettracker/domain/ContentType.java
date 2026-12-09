@@ -1,4 +1,4 @@
-package domain;
+package io.github.mordewtf28.gamingbudgettracker.domain;
 
 public enum ContentType {
     EXTENDMAP,

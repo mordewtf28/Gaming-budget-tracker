@@ -1,5 +1,5 @@
 
-package domain;
+package io.github.mordewtf28.gamingbudgettracker.domain;
 
 import java.time.Duration;
 

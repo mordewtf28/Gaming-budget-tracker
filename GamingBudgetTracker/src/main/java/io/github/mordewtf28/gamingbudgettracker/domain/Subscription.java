@@ -1,4 +1,4 @@
-package domain;
+package io.github.mordewtf28.gamingbudgettracker.domain;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;
