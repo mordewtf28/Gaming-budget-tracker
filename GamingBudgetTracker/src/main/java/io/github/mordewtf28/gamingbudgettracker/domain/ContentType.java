@@ -1,9 +1,13 @@
 package io.github.mordewtf28.gamingbudgettracker.domain;
 
 public enum ContentType {
-    EXTENDMAP,
+    MAPEXTENSION,
     GUNS,
     VEHICLES,
     STORY,
-    OTHER
+    BOSSES,
+    CHARACTERS,
+    SKINS,
+    PACKAGE,
+    GAMEMECHANICS
 }
