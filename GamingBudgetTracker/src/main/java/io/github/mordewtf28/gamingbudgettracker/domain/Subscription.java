@@ -6,16 +6,12 @@ import java.time.YearMonth;
 
 public class Subscription extends Expense {
 
-    private LocalDate startDate;
     private LocalDate cancellationDate;
     private SubscriptionType subscriptionType;
 
     public Subscription(String gameId, BigDecimal amount, LocalDate date,
-            LocalDate startDate, LocalDate cancellationDate,
-            SubscriptionType suscriptionType) {
+             SubscriptionType suscriptionType) {
         super(gameId, amount, date);
-        this.startDate = startDate;
-        this.cancellationDate = cancellationDate;
         this.subscriptionType = suscriptionType;
 
     }
