@@ -13,7 +13,7 @@ public class Purchase extends Expense {
 
     @Override
     public BigDecimal calculateEquivalentMonthlyCost(YearMonth month) {
-        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+        throw new UnsupportedOperationException("Not supported yet.");
     }
     
     
