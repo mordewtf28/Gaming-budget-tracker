@@ -3,7 +3,7 @@ package io.github.mordewtf28.gamingbudgettracker.domain;
 
 import java.time.Duration;
 
-public class Game{
+public class Game {
     
     private String title;
     private String id;

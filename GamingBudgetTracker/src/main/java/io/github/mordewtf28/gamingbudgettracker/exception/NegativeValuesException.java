@@ -1,4 +1,4 @@
-
+   
 package io.github.mordewtf28.gamingbudgettracker.exception;
 
 import java.math.BigDecimal;
