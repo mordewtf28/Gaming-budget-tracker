@@ -1,5 +1,8 @@
 target/
-.class
+*.class
+nb-configuration.xml
+nbactions.xml
+.env
 /nbproject/private/
 .DS_Store
 Thumbs.db
