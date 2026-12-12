@@ -10,9 +10,9 @@ public class Subscription extends Expense {
     private SubscriptionType subscriptionType;
 
     public Subscription(String gameId, BigDecimal amount, LocalDate date,
-             SubscriptionType suscriptionType) {
+             SubscriptionType subscriptionType) {
         super(gameId, amount, date);
-        this.subscriptionType = suscriptionType;
+        this.subscriptionType = subscriptionType;
 
     }
 
