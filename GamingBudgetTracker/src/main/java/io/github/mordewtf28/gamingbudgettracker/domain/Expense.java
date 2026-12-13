@@ -31,6 +31,5 @@ public abstract class Expense {
     public LocalDate getDate() {
         return date;
     }
-    
-    
+     
 }

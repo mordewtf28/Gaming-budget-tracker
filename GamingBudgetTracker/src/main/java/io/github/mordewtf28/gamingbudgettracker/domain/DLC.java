@@ -7,11 +7,13 @@ import java.time.YearMonth;
 public class DLC extends Expense {
 
     private ContentType contentType;
+    private String name;
 
     public DLC(String gameId, BigDecimal amount, LocalDate date,
-            ContentType contentType) {
+            ContentType contentType, String name) {
         super(gameId, amount, date);
         this.contentType = contentType;
+        this.name = name;
     }
 
     @Override
