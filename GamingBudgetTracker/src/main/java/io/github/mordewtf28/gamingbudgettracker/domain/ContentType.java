@@ -9,5 +9,6 @@ public enum ContentType {
     CHARACTERS,
     SKINS,
     PACKAGE,
-    GAME_MECHANICS
+    GAME_MECHANICS,
+    OTHER
 }
