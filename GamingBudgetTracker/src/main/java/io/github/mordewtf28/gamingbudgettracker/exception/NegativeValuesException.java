@@ -7,7 +7,7 @@ import java.time.Duration;
 
 public class NegativeValuesException extends RuntimeException {
 
-    public NegativeValuesException(String name, Object value) {
-        super("The value:" + value + " could not be less than zero in " + name);   
+    public NegativeValuesException(String field, Object value) {
+        super("The value:" + value + " could not be less than zero in " + field);   
     }   
 }
