@@ -7,15 +7,7 @@ import java.time.Duration;
 
 public class NegativeValuesException extends RuntimeException {
 
-    public NegativeValuesException(BigDecimal amount) {
-        super("Amount of any expense could not be negative");
-        
-    }
-    public NegativeValuesException(Duration playedHours){
-         super("Played hours could not be minor to 0");
-    }
-    
-    
-    
-    
+    public NegativeValuesException(String name, Object value) {
+        super("The value:" + value + " could not be less than zero in " + name);   
+    }   
 }
