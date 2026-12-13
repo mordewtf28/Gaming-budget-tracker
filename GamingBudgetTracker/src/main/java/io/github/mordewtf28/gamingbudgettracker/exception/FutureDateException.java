@@ -5,8 +5,8 @@ import java.time.LocalDate;
 
 public class FutureDateException extends RuntimeException {
     
-    public FutureDateException(LocalDate date){
-        super("The date could not pass" + LocalDate.now());    
+    public FutureDateException(LocalDate futureDate){
+        super("The date: " + futureDate + "has not yet passed");    
     }
     
 }
