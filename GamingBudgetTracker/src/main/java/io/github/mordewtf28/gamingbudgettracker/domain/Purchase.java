@@ -13,7 +13,11 @@ public class Purchase extends Expense {
 
     @Override
     public BigDecimal calculateEquivalentMonthlyCost(YearMonth month) {
-        throw new UnsupportedOperationException("Not supported yet.");
+        YearMonth purchaseMonth = YearMonth.from(getDate());
+        if(month.equals(purchaseMonth))
+            return getAmount();
+        
+        return BigDecimal.ZERO;
     }
     
     
