@@ -22,7 +22,11 @@ public class DLC extends Expense {
 
     @Override
     public BigDecimal calculateEquivalentMonthlyCost(YearMonth month) {
-        throw new UnsupportedOperationException("Not supported yet.");
+       YearMonth DLCmonth = YearMonth.from(getDate());
+        if(month.equals(DLCmonth))
+            return getAmount();
+        
+        return BigDecimal.ZERO;
     }
 
 }
