@@ -24,5 +24,28 @@ public class Game {
         }
         this.playedTime = playedTime;
     }
-    
+
+    public String getTitle() {
+        return title;
+    }
+
+    public String getId() {
+        return id;
+    }
+
+    public GameState getState() {
+        return state;
+    }
+
+    public Duration getPlayedTime() {
+        return playedTime;
+    }
+
+    public void setState(GameState state) {
+        this.state = state;
+    }
+
+    public void setPlayedTime(Duration playedTime) {
+        this.playedTime = playedTime;
+    }   
 }
