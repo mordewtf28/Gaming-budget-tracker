@@ -10,19 +10,19 @@ public class Game {
     private String title;
     private String id;
     private GameState state;
-    private Duration playedHours;
+    private Duration playedTime;
 
-    public Game(String title, String id, GameState state, Duration playedHours) {
+    public Game(String title, String id, GameState state, Duration playedTime) {
         if(title == null || title.isBlank()){
             throw new BlankFieldException(title);
         }
         this.title = title;
         this.id = id;
         this.state = state;
-        if(playedHours.isNegative()){
-            throw new NegativeValuesException("Played hours", playedHours.toString());
+        if(playedTime.isNegative()){
+            throw new NegativeValuesException("Played time", playedTime.toString());
         }
-        this.playedHours = playedHours;
+        this.playedTime = playedTime;
     }
     
 }
